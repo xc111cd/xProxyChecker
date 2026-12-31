@@ -26,7 +26,7 @@ Most open-source proxy checkers are fragile scripts that leak sockets, hang on s
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/xProxy-Checker.git
+git clone https://github.com/xc111cd/xProxyChecker
 cd xProxy-Checker
 pip install -r requirements.txt
 ```
